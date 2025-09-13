@@ -1,0 +1,233 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.report-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.report-form {
+    width: 500px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.date-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-inputs input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.date-inputs span {
+    color: #777;
+}
+
+.users-container {
+    margin-top: 25px;
+}
+
+.users-container label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.user-selection {
+    margin-bottom: 15px;
+}
+
+.user-select-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.user-select-row select {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.remove-user {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-user:hover {
+    background-color: #c0392b;
+}
+
+.add-user-btn {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.add-user-btn:hover {
+    background-color: #27ae60;
+}
+
+.checkbox-item {
+    margin: 12px 0;
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-item input {
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+}
+
+.checkbox-item label {
+    margin: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 15px;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.report-results {
+    margin-top: 30px;
+    display: none;
+}
+
+.report-results h2 {
+    text-align: center;
+}
+
+
+.user-report {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.user-report h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+#report-data {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* именно это центрирует саму таблицу */
+    overflow-x: auto; /* горизонтальная прокрутка при переполнении */
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+    padding: 8px 0;
+}
+
+.report-table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: auto;
+    max-width: 1200px;
+    min-width: 600px;
+    table-layout: fixed;
+}
+
+.report-table th,
+.report-table td {
+    text-align: left;
+    padding: 10px;
+    border: 1px solid darkgray;
+}
+
+
+.error {
+    color: #e74c3c;
+    padding: 10px;
+    background-color: #ffeaea;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    display: none;
+}

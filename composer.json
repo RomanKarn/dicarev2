@@ -1,0 +1,6 @@
+{
+    "require": {
+        "meiji/yandex-metrika-offline-conversion-php": "^0.1.1",
+        "amocrm/amocrm-api-library": "^1.13"
+    }
+}

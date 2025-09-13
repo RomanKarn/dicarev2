@@ -1,0 +1,1748 @@
+Array
+(
+    [0] => 1750792470198003712
+    [1] => target_request
+    [2] => 1752477086
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 903101651
+            [create_time] => 2025-07-14T10:11:26+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1749207597415870395
+    [1] => consultation_scheduled
+    [2] => 1752571789
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 903698242
+            [create_time] => 2025-07-15T12:29:49+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752064194766130309
+    [1] => target_request
+    [2] => 1752657394
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 904206183
+            [create_time] => 2025-07-16T12:16:34+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752663905935422310
+    [1] => target_request
+    [2] => 1752675651
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 904399119
+            [create_time] => 2025-07-16T17:20:51+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752735329211203534
+    [1] => target_request
+    [2] => 1752736242
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 904646214
+            [create_time] => 2025-07-17T10:10:42+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1751894389976257704
+    [1] => target_request
+    [2] => 1752818080
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905048979
+            [create_time] => 2025-07-18T08:54:40+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752772247889013771
+    [1] => target_request
+    [2] => 1752824334
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905107177
+            [create_time] => 2025-07-18T10:38:54+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752772247889013771
+    [1] => consultation_scheduled
+    [2] => 1752825464
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905117242
+            [create_time] => 2025-07-18T10:57:44+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1750157140129261893
+    [1] => target_request
+    [2] => 1752829965
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905166817
+            [create_time] => 2025-07-18T12:12:45+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1752842346706343004
+    [1] => target_request
+    [2] => 1752844499
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905311073
+            [create_time] => 2025-07-18T16:14:59+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 175082801072856468
+    [1] => consultation_scheduled
+    [2] => 1752917173
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 905607762
+            [create_time] => 2025-07-19T12:26:13+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753249422778469098
+    [1] => target_request
+    [2] => 1753265552
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 907444609
+            [create_time] => 2025-07-23T13:12:32+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753267686123930458
+    [1] => target_request
+    [2] => 1753300530
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 907719748
+            [create_time] => 2025-07-23T22:55:30+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753267686123930458
+    [1] => consultation_scheduled
+    [2] => 1753300556
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 907719785
+            [create_time] => 2025-07-23T22:55:56+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1741722779857278930
+    [1] => target_request
+    [2] => 1753508139
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 908796369
+            [create_time] => 2025-07-26T08:35:39+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753501874258674267
+    [1] => target_request
+    [2] => 1753550014
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 909060214
+            [create_time] => 2025-07-26T20:13:33+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1737731993263296430
+    [1] => target_request
+    [2] => 1753695046
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 909655319
+            [create_time] => 2025-07-28T12:30:46+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753716250847305106
+    [1] => target_request
+    [2] => 1753719694
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 909894190
+            [create_time] => 2025-07-28T19:21:34+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753716250847305106
+    [1] => consultation_scheduled
+    [2] => 1753721392
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 909902794
+            [create_time] => 2025-07-28T19:49:52+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 175378886672401193
+    [1] => target_request
+    [2] => 1753795544
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 910330254
+            [create_time] => 2025-07-29T16:25:44+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1745851037777262474
+    [1] => target_request
+    [2] => 1753855228
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 910566138
+            [create_time] => 2025-07-30T09:00:28+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753716250847305106
+    [1] => target_request
+    [2] => 1753868199
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 910703730
+            [create_time] => 2025-07-30T12:36:38+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753893992308031328
+    [1] => target_request
+    [2] => 1753894613
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 910944514
+            [create_time] => 2025-07-30T19:56:53+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753522634645689371
+    [1] => target_request
+    [2] => 1753965518
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911324380
+            [create_time] => 2025-07-31T15:38:38+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753960291370820298
+    [1] => target_request
+    [2] => 1753971670
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911387279
+            [create_time] => 2025-07-31T17:21:10+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753960291370820298
+    [1] => consultation_scheduled
+    [2] => 1753971674
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911387313
+            [create_time] => 2025-07-31T17:21:14+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1730929709860932229
+    [1] => target_request
+    [2] => 1753972660
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911396461
+            [create_time] => 2025-07-31T17:37:40+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1730929709860932229
+    [1] => consultation_scheduled
+    [2] => 1753972664
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911396512
+            [create_time] => 2025-07-31T17:37:44+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 173203548849849210
+    [1] => target_request
+    [2] => 1754031205
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 911619615
+            [create_time] => 2025-08-01T09:53:25+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1750678346149191763
+    [1] => consultation_scheduled
+    [2] => 1754153238
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 912332626
+            [create_time] => 2025-08-02T19:47:18+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754390623616349643
+    [1] => consultation_scheduled
+    [2] => 1754393926
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 913521652
+            [create_time] => 2025-08-05T14:38:46+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1744810652724771981
+    [1] => consultation_scheduled
+    [2] => 1754459401
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 913812785
+            [create_time] => 2025-08-06T08:50:01+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1744715128737759286
+    [1] => consultation_scheduled
+    [2] => 1754459852
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 913814643
+            [create_time] => 2025-08-06T08:57:32+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754415351361353881
+    [1] => consultation_scheduled
+    [2] => 1754465729
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 913876386
+            [create_time] => 2025-08-06T10:35:29+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 175446575720579102
+    [1] => target_request
+    [2] => 1754467315
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 913892403
+            [create_time] => 2025-08-06T11:01:55+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754460331379267874
+    [1] => target_request
+    [2] => 1754495611
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 914165159
+            [create_time] => 2025-08-06T18:53:31+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754390623616349643
+    [1] => target_request
+    [2] => 1754634851
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 914819936
+            [create_time] => 2025-08-08T09:34:10+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754641693111947717
+    [1] => target_request
+    [2] => 1754645825
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 914930513
+            [create_time] => 2025-08-08T12:37:05+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754641693111947717
+    [1] => consultation_scheduled
+    [2] => 1754645865
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 914930981
+            [create_time] => 2025-08-08T12:37:45+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1730929709860932229
+    [1] => target_request
+    [2] => 1754664046
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915103104
+            [create_time] => 2025-08-08T17:40:46+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754715025516457659
+    [1] => target_request
+    [2] => 1754718425
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915269959
+            [create_time] => 2025-08-09T08:47:05+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754715025516457659
+    [1] => consultation_scheduled
+    [2] => 1754718441
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915269999
+            [create_time] => 2025-08-09T08:47:21+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1730929709860932229
+    [1] => consultation_scheduled
+    [2] => 1754751425
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915492332
+            [create_time] => 2025-08-09T17:57:05+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754516089524040253
+    [1] => target_request
+    [2] => 1754836985
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915817675
+            [create_time] => 2025-08-10T17:43:05+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754779219549043738
+    [1] => target_request
+    [2] => 1754841673
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 915841339
+            [create_time] => 2025-08-10T19:01:13+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754898558600967281
+    [1] => target_request
+    [2] => 1754899498
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916064282
+            [create_time] => 2025-08-11T11:04:58+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753776944339069428
+    [1] => target_request
+    [2] => 1754907213
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916145007
+            [create_time] => 2025-08-11T13:13:33+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754898558600967281
+    [1] => consultation_scheduled
+    [2] => 1754908153
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916155337
+            [create_time] => 2025-08-11T13:29:13+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1730929709860932229
+    [1] => target_request
+    [2] => 1754983828
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916547603
+            [create_time] => 2025-08-12T10:30:28+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 175497156766828973
+    [1] => target_request
+    [2] => 1754999907
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916690166
+            [create_time] => 2025-08-12T14:58:27+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753725658586853497
+    [1] => target_request
+    [2] => 1755021813
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916871440
+            [create_time] => 2025-08-12T21:03:33+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1753725658586853497
+    [1] => consultation_scheduled
+    [2] => 1755022123
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 916873853
+            [create_time] => 2025-08-12T21:08:42+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755116150814680824
+    [1] => consultation_scheduled
+    [2] => 1755150190
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 917525054
+            [create_time] => 2025-08-14T08:43:10+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755159647389666642
+    [1] => consultation_scheduled
+    [2] => 1755162081
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 917638226
+            [create_time] => 2025-08-14T12:01:21+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755173881183069274
+    [1] => consultation_scheduled
+    [2] => 1755180633
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 917824441
+            [create_time] => 2025-08-14T17:10:33+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754041066643873170
+    [1] => target_request
+    [2] => 1755425861
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 918928854
+            [create_time] => 2025-08-17T13:17:41+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 174492088064347391
+    [1] => target_request
+    [2] => 1755428146
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 918941200
+            [create_time] => 2025-08-17T13:55:45+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755273873762293019
+    [1] => target_request
+    [2] => 1755523159
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 919452186
+            [create_time] => 2025-08-18T16:19:19+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755589431105823553
+    [1] => target_request
+    [2] => 1755590632
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 919757652
+            [create_time] => 2025-08-19T11:03:52+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755589431105823553
+    [1] => consultation_scheduled
+    [2] => 1755592574
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 919778944
+            [create_time] => 2025-08-19T11:36:14+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755498866880355435
+    [1] => target_request
+    [2] => 1755609727
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 919954302
+            [create_time] => 2025-08-19T16:22:06+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1734157399230060314
+    [1] => target_request
+    [2] => 1755616644
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920012596
+            [create_time] => 2025-08-19T18:17:24+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755636318197756735
+    [1] => target_request
+    [2] => 1755682648
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920320685
+            [create_time] => 2025-08-20T12:37:28+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755058514789285855
+    [1] => target_request
+    [2] => 1755686744
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920365788
+            [create_time] => 2025-08-20T13:45:44+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755058514789285855
+    [1] => consultation_scheduled
+    [2] => 1755686779
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920366139
+            [create_time] => 2025-08-20T13:46:19+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755645498244437656
+    [1] => target_request
+    [2] => 1755686922
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920367341
+            [create_time] => 2025-08-20T13:48:42+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754415351361353881
+    [1] => target_request
+    [2] => 1755690368
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920402791
+            [create_time] => 2025-08-20T14:46:08+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1748610715834572825
+    [1] => target_request
+    [2] => 1755707042
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920555472
+            [create_time] => 2025-08-20T19:24:02+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1748610715834572825
+    [1] => consultation_scheduled
+    [2] => 1755710807
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 920576241
+            [create_time] => 2025-08-20T20:26:47+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755645498244437656
+    [1] => target_request
+    [2] => 1755829483
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 921168233
+            [create_time] => 2025-08-22T05:24:43+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755867443446034129
+    [1] => target_request
+    [2] => 1755871280
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 921492108
+            [create_time] => 2025-08-22T17:01:20+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755867443446034129
+    [1] => consultation_scheduled
+    [2] => 1755874410
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 921518081
+            [create_time] => 2025-08-22T17:53:30+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755273873762293019
+    [1] => consultation_scheduled
+    [2] => 1755936509
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 921726474
+            [create_time] => 2025-08-23T11:08:29+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755961993320506786
+    [1] => target_request
+    [2] => 1755969074
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 921931030
+            [create_time] => 2025-08-23T20:11:14+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1755853798404051557
+    [1] => consultation_scheduled
+    [2] => 1756197789
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 922981857
+            [create_time] => 2025-08-26T11:43:09+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
+Array
+(
+    [0] => 1754927118288934338
+    [1] => target_request
+    [2] => 1756199687
+)
+
+stdClass Object
+(
+    [uploading] => stdClass Object
+        (
+            [id] => 923003585
+            [create_time] => 2025-08-26T12:14:47+03:00
+            [source_quantity] => 1
+            [line_quantity] => 1
+            [comment] => Комментарий к загрузке
+            [type] => BASIC
+            [client_id_type] => CLIENT_ID
+            [status] => UPLOADED
+        )
+
+)
+
